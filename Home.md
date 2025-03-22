@@ -1,1 +1,1 @@
-Welcome to the hrtor wiki! Choose hrtor's version from SideBar.
+Welcome to Hrtor wiki
