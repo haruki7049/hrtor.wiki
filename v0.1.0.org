@@ -24,20 +24,20 @@ This version's hrtor is [[https://github.com/haruki7049/hrtor/releases/tag/v0.1.
 
 #+begin_src lua
   commands = {
-    add = "ADD",
-    print = "PRINT",
-    write = "WRITE",
-    delete_all = "DELETE_ALL",
-    exit = "EXIT"
+      add = "ADD",
+      print = "PRINT",
+      write = "WRITE",
+      delete_all = "DELETE_ALL",
+      exit = "EXIT"
   }
 #+end_src
 
 #+begin_src lua
   commands = {
-    add = "a",
-    print = "p",
-    write = "w",
-    delete_all = "dA",
-    exit = "q"
+      add = "a",
+      print = "p",
+      write = "w",
+      delete_all = "dA",
+      exit = "q"
   }
 #+end_src
